@@ -1,0 +1,6 @@
+<svg viewBox="0 0 60 145" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <polygon points="20,0 30,0 30,70 0,70" fill="#202D3A" />
+  <polygon points="30,0 50,0 30,70" fill="#202D3A" opacity="0.6" />
+  <polygon points="30,75 40,75 40,145 10,145" fill="#202D3A" />
+  <polygon points="40,75 60,75 40,145" fill="#202D3A" opacity="0.6" />
+</svg>
